@@ -1,5 +1,6 @@
-# SWIM/PMF
-## Échantillonnage du lexique
+# SWIM/PMF  
+
+## Échantillonnage du lexique  
 1. Lexique
  - Formes fléchies phonologiques (BDLex)
  - Fréquences de formes (Lexique3)
@@ -11,13 +12,15 @@
 1. Paradigmes
  - Mise en paradigme
  - Flexion inhérente
-## Génération automatique de paradigmes
-### Entrées
+
+## Génération automatique de paradigmes  
+
+### Entrées  
 1. PredSPE
  - Règles de transformation case à case
  - Classes de transformations pondérées
 1. Lexique
  - dictionnaire de formes
 
-### Sortie
+### Sortie  
 - Paradigme généré (dictionnaire de formes)

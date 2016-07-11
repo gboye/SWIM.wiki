@@ -8,6 +8,9 @@
  - Tirages aléatoires de formes
   - tirage progressif
   - fréquences internes à l'échantillon
+1. Paradigmes
+ - Mise en paradigme
+ - Flexion inhérente
 ## Génération automatique de paradigmes
 ### Entrées
 1. PredSPE

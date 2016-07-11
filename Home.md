@@ -1,5 +1,14 @@
-# PDM
-## génération automatique de paradigmes
+# SWIM/PMF
+## Échantillonnage du lexique
+1. Lexique
+ - Formes fléchies phonologiques (BDLex)
+ - Fréquences de formes (Lexique3)
+1. Échantillonnage
+ - Interpolation de fréquences
+ - Tirages aléatoires de formes
+  - tirage progressif
+  - fréquences internes à l'échantillon
+## Génération automatique de paradigmes
 ### Entrées
 1. PredSPE
  - Règles de transformation case à case
@@ -8,4 +17,4 @@
  - dictionnaire de formes
 
 ### Sortie
-- paradigme généré (dictionnaire de formes)
+- Paradigme généré (dictionnaire de formes)

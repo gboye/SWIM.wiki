@@ -9,7 +9,7 @@
 1. Échantillonnage (SampleManagement/TirageEchantillon-Lexique3.ipynb)
  - Interpolation de fréquences
  - Tirages aléatoires de formes 
-  - tirage progressif
+ -- tirage progressif
   - fréquences internes à l'échantillon
 1. Paradigmes 
  - Mise en paradigme

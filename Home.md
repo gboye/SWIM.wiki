@@ -9,12 +9,12 @@
 1. Échantillonnage (SampleManagement/TirageEchantillon-Lexique3.ipynb)
  - Interpolation de fréquences
  - Tirages aléatoires de formes 
- -- tirage progressif
-  - fréquences internes à l'échantillon
+   - tirage progressif
+   - fréquences internes à l'échantillon
 1. Paradigmes 
  - Mise en paradigme
-  - morphosyntaxique
-  - morphomique (ParadigmGeneration/OMP-Generation.ipynb => XXX-Morphomes.pkl)
+   - morphosyntaxique
+   - morphomique (ParadigmGeneration/OMP-Generation.ipynb => XXX-Morphomes.pkl)
  - Flexion inhérente
 
 ## Génération automatique de paradigmes  
@@ -31,14 +31,14 @@
 
 - Paradigme généré (dictionnaire de formes)
  - pour chaque lexème en entrée :
-  - graphe orienté
-   - lien entre entrée et sortie pondéré par le coefficient de distribution de la classeCF
-  - graphe non-orienté
-   - lien entre deux points si le graphe orienté a un lien dans chaque sens
-   - poids moyen entre les deux liens orientés
-  - extraction des cliques de formes
-   - sélection des cliques fidèles au formes d'entrée
-   - sélection des plus grandes cliques
-   - sélection de la clique avec le score maximal parmi les plus grandes
-  - écriture d'un dictionnaire de formes pour le lexème
+   - graphe orienté
+     - lien entre entrée et sortie pondéré par le coefficient de distribution de la classeCF
+   - graphe non-orienté
+     - lien entre deux points si le graphe orienté a un lien dans chaque sens
+     - poids moyen entre les deux liens orientés
+   - extraction des cliques de formes
+     - sélection des cliques fidèles au formes d'entrée
+     - sélection des plus grandes cliques
+     - sélection de la clique avec le score maximal parmi les plus grandes
+   - écriture d'un dictionnaire de formes pour le lexème
  - écriture d'un CSV de l'ensemble des paradigmes remplis

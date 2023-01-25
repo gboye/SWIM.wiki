@@ -1,0 +1,1 @@
+Lexique3 est une base de données lexicales libre qui contient pour chaque mot, son orthographe, son lemme, sa prononciation (hors liaison), sa catégorie, des propriétés morphosyntaxiques, sa fréquence dans une base de données de sous-titres et dans Frantext, la fréquence de son lemme dans les sous-titres et Frantext, et de nombreuses autres informations.

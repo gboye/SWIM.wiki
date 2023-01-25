@@ -1,1 +1,3 @@
-Ce script analyse un tirage de référence, par exemple, un fichier longitudinal morphosyntaxique ([[Longitudinal-XXX.pkl]]) ou morphomique ([[Longitudinal-XXX-Morphomes.pkl]]) pour produire des tableaux de paradigmes.
+Ce script analyse un tirage de référence, par exemple, un fichier longitudinal morphosyntaxique ([[Longitudinal-XXX.pkl]]) ou morphomique ([[Longitudinal-XXX-Morphomes.pkl]]) pour produire un tableau du paradigme initial et des règles associées.
+
+Le tableau du paradigme initial est un fichier CSV avec un entête qui donne le nom des cases utilisées. Les lignes sont indexées par les noms de lemme. Les cases contiennent la forme phonologique ajustée correspondant au lemme et à la case. L'ajustement phonologique correspond à la neutralisation indiquée (N,S,X). Pour les formes surabondantes, elles sont stockées ensemble dans la même case, séparées par une virgule.

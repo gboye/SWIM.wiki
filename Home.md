@@ -3,10 +3,10 @@
 ## Échantillonnage du lexique  
 
 1. Lexique (ParadigmGeneration/[[MGC-LexiqueComplet-Verbes3-CoformesLexemes.ipynb]])
- - Formes fléchies phonologiques (BDLex)
- - Fréquences de formes (Lexique3)
- - Fréquences ajustées par association entre Fréquence de lexème et Fréquence de cases => Verbes3.pkl
-1. Échantillonnage (SampleManagement/TirageEchantillon-Lexique3.ipynb)
+ - Formes fléchies phonologiques ([[BDLex]])
+ - Fréquences de formes ([[Lexique3]])
+ - Fréquences ajustées par association entre Fréquence de lexème et Fréquence de cases => [[Verbes3.pkl]]
+1. Échantillonnage (SampleManagement/[[TirageEchantillon-Lexique3.ipynb]])
  - Interpolation de fréquences
  - Tirages aléatoires de formes 
    - tirage progressif
@@ -14,16 +14,16 @@
 1. Paradigmes 
  - Mise en paradigme
    - morphosyntaxique
-   - morphomique (ParadigmGeneration/OMP-Generation.ipynb => XXX-Morphomes.pkl)
+   - morphomique (ParadigmGeneration/[[OMP-Generation.ipynb]] => [[XXX-Morphomes.pkl]])
  - Flexion inhérente
-[PAGE]
+
 ## Génération automatique de paradigmes  
 
 ### Entrées  
 
-1. PredSPE (ParadigmGeneration/MGC01-AnalyzeSample1-ContextFree.ipynb => XXX-Regles.pkl)
- - Règles de transformation case à case (class paireClasses: patrons)
- - Classes de transformations pondérées (class paireClasses: classeCF)
+1. PredSPE (ParadigmGeneration/[[MGC01-AnalyzeSample1-ContextFree.ipynb]] => [[XXX-Regles.pkl]])
+ - Règles de transformation case à case (class [[paireClasses: patrons]])
+ - Classes de transformations pondérées (class [[paireClasses: classeCF]])
 1. Lexique
  - dictionnaire de formes
 

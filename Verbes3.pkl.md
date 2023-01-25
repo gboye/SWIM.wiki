@@ -1,1 +1,0 @@
-Verbe3 est une version de la base de données [[Verbe2]] dont les fréquences ont été ajustées pour tenir compte des différences de fréquences entre lemmes. Cette différence apparaît spécifiquement pour les lemmes présents dans [[Lexique3]] mais dont certaines formes ne sont pas référencées dans la base de données. Dans [[Verbe2]], 

@@ -1,0 +1,1 @@
+Ce script sélectionne des échantillons de différentes tailles dans un répertoire pour constituer un ensemble de corpus d'apprentissage pour SWiM. On peut régler la progression des échantillons en choisissant des tailles croissantes pour examiner l'évolution tardive à grande échelle.

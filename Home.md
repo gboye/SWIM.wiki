@@ -5,7 +5,7 @@
 1. Lexique (ParadigmGeneration/[[MGC-LexiqueComplet-Verbes3-CoformesLexemes.ipynb]])
  - Formes fléchies phonologiques ([[BDLex]])
  - Fréquences de formes ([[Lexique3]])
- - Fréquences ajustées par association entre Fréquence de lexème et Fréquence de cases => [[Verbes3.pkl]]
+ - Fréquences ajustées par association entre Fréquence de lexème et Fréquence de cases => [[Verbes3]].pkl
 1. Échantillonnage (SampleManagement/[[TirageEchantillon-Lexique3.ipynb]])
  - Interpolation de fréquences
  - Tirages aléatoires de formes 

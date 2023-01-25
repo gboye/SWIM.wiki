@@ -1,0 +1,1 @@
+Verbes2 est une base de données lexicale qui contient l'ensemble des formes verbales des lemmes présents dans [[Lexique3]]. Pour les lemmes dont certaines formes n'ont pas d'occurrences dans [[Lexique3]], la fréquence de ces formes est calculées à partir de la fréquence du lemme en ajoutant un coefficient fixe.

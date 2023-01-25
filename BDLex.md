@@ -1,0 +1,1 @@
+BDLex est une base de données lexicales sous licence qui contient pour chaque mot, son orthographe, son lemme, sa prononciation, son appendice de liaison, sa catégorie, ses propriétés morphosyntaxiques.

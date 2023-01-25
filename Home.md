@@ -13,8 +13,8 @@
    - fréquences internes à l'échantillon
 1. Paradigmes 
  - Mise en paradigme
-   - morphosyntaxique
-   - morphomique (ParadigmGeneration/[[OMP-Generation.ipynb]] => [[XXX-Morphomes.pkl]])
+   - morphosyntaxique (SampleManagement/[[AssemblerLexiqueLongitudinal.ipynb]] => [[Longitudinal-XXX.pkl]])
+   - morphomique (ParadigmGeneration/[[OMP-Generation.ipynb]] => [[Longitudinal-XXX-Morphomes.pkl]])
  - Flexion inhérente
 
 ## Génération automatique de paradigmes  

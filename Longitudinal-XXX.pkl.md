@@ -1,0 +1,1 @@
+Ces fichiers contiennent les tirages lexicaux correspondant à chaque étape de la progression longitudinale. Les cases sont repérées morphosyntaxiquement contrairement aux fichiers [[Longitudinal-XXX-Morphomes.pkl]] où les cases utilisées sont morphomiques.

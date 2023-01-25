@@ -1,0 +1,1 @@
+Ce script analyse un tirage de référence, par exemple, un fichier longitudinal morphosyntaxique ([[Longitudinal-XXX.pkl]]) ou morphomique ([[Longitudinal-XXX-Morphomes.pkl]]) pour produire des tableaux de paradigmes.
